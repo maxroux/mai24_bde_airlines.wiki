@@ -1,17 +1,22 @@
 Welcome to the mai24_bde_airlines wiki!
 
-# En bref..
+***
+Description du projet:
 
-# Acquisition de données
+***
+
+
+#1.  Acquisition de données
 ## Sources:
 xx
 ## Méthode d'obtention des données
 
 
-# Traitement
+#2. Traitement
 
 xx
 
-# Visualisation
+#3. Visualisation
+xx
 
 xx
