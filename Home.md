@@ -6,17 +6,18 @@ Description du projet:
 ***
 
 
-#1.  Acquisition de données
+# 1.  Acquisition de données
+
 ## Sources:
 xx
+
 ## Méthode d'obtention des données
+xx
 
-
-#2. Traitement
+# 2. Traitement
 
 xx
 
-#3. Visualisation
-xx
+# 3. Visualisation
 
 xx
