@@ -28,7 +28,9 @@ Sous-étapes:
 - Mise en place de ML Flow 
 
 # Étape 4 : Déploiement
-Idée : FastAPI + docker + dashboard Dash ou Gradio 
+Idée : FastAPI sous docker  
+Facultatif : dashboard Dash ou page web simple avec les petits avions qui bougent en temps réel. 
+Stack technique : openstreetmap + Flask SocketIO (temps réel) pour le server web
 
 
 # Étape 5 : Automatisation et Monitoring
