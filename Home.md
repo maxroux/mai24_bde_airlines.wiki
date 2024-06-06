@@ -28,7 +28,8 @@ Sous-étapes:
 - Mise en place de ML Flow 
 
 # Étape 4 : Déploiement
-Idée : FastAPI + docker
+Idée : FastAPI + docker + dashboard Dash ou Gradio 
+
 
 # Étape 5 : Automatisation et Monitoring
 Idée : Automatisation avec Airflow pour l'ingestion + DBT pour le dataprep + Monitoring avec Prometheus et Grafana
