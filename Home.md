@@ -15,16 +15,4 @@ Description du projet:
 | Flight Status             | GET /operations/flightstatus/{flightNumber}/{date}                                                            | Suivi en temps réel des vols spécifiques par numéro de vol + maj de statut et des retards   | [Lien](https://developer.lufthansa.com/docs/read/api_details/operations/Flight_Status) |
 | Reference Data            | GET /references/{type} (airports, airlines, cities, countries etc)                                          | Données statiques sur les aéroports, les compagnies aériennes etc                             | [Lien](https://developer.lufthansa.com/docs/read/api_details/reference_data/Airlines) |
 | Customer Flight Information| GET /operations/customerflightinformation/{flightNumber}/{date}                                              |Information sur les vols des clients                                           | [Lien](https://developer.lufthansa.com/docs/read/api_details/operations/Customer_Flight_Information) |
-| Notifications             | POST /notifications/subscribe                                                                                 | Abonnement aux notifications en temps réel sur les changements de statut des vols.         | [Lien](https://developer.lufthansa.com/docs/read/api_details/notifications) |
-
-
-## Méthode d'obtention des données
-xx
-
-# 2. Traitement
-
-xx
-
-# 3. Visualisation
-
-xx
+| Notifications             | POST /notifications/subscribe                                                                                
