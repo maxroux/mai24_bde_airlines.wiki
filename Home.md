@@ -14,10 +14,22 @@ Stockage temporaire : format JSON ou CSV.
 
 # Étape 2 : Data Architecture 
 Idée : 
-- 1 base de données relationnelle pour les données fixes (informations sur compagnies, les aéroports) : MySQL ou PostgreSQL.
+- 1 base de données relationnelle pour les données fixes (informations sur compagnies, les aéroports) : MySQL ou PostgreSQL. (Prévoir diagramme)
 - NoSQL pour les données variables & véloces (statuts des vols) : MongoDB (ou Elasticsearch?)
 
 # Étape 3 : Consommation de la donnée
+Idée : un algorithme ML de prédiction de retard des avions.
+Sous-étapes: 
+- dataprep & data cleaning
+- dataset entrainement (assez de données?)
+- GridSearch pour le choix de l'algo.
+- Mise en place de ML Flow 
+
 # Étape 4 : Déploiement
+Idée : FastAPI + docker
+
 # Étape 5 : Automatisation et Monitoring
+Idée : Automatisation avec Airflow pour l'ingestion + DBT pour le dataprep + Monitoring avec Prometheus et Grafana
+
 # Étape 6 : Soutenance
+Idée : Préparation présentation + doc technique
