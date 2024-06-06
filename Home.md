@@ -1,6 +1,6 @@
 Welcome to the mai24_bde_airlines wiki!
 
-# 1.  Acquisition de données
+# Étape 1 : Acquisition de données
 
 ## Sources:
 | API name                  | API Route                                                                                                      | Commentaire                                                                                                             | Lien documentation |
@@ -9,3 +9,15 @@ Welcome to the mai24_bde_airlines wiki!
 | Flight Status             | GET /operations/flightstatus/{flightNumber}/{date}                                                            | Suivi en temps réel des vols spécifiques par numéro de vol + maj de statut et des retards   | [Lien](https://developer.lufthansa.com/docs/read/api_details/operations/Flight_Status) |
 | Reference Data            | GET /references/{type} (airports, airlines, cities, countries etc)                                          | Données statiques sur les aéroports, les compagnies aériennes etc                             | [Lien](https://developer.lufthansa.com/docs/read/api_details/reference_data/Airlines) |
 | Customer Flight Information| GET /operations/customerflightinformation/{flightNumber}/{date}                                              |Information sur les vols des clients                                           | [Lien](https://developer.lufthansa.com/docs/read/api_details/operations/Customer_Flight_Information) |                                                                             
+
+Stockage temporaire : format JSON ou CSV.
+
+# Étape 2 : Data Architecture 
+Idée : 
+- 1 base de données relationnelle pour les données fixes (informations sur compagnies, les aéroports) : MySQL ou PostgreSQL.
+- NoSQL pour les données variables & véloces (statuts des vols) : MongoDB (ou Elasticsearch?)
+
+# Étape 3 : Consommation de la donnée
+# Étape 4 : Déploiement
+# Étape 5 : Automatisation et Monitoring
+# Étape 6 : Soutenance
